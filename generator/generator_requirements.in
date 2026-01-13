@@ -1,10 +1,10 @@
-django==1.8.16
+django==4.2.26
 httplib2==0.20.4
 absl-py==2.1.0
 python-gflags==3.1.2
 google-api-python-client==1.7.7
 cachetools==3.1.1
 pyparsing==2.4.7
-rsa==4.0.0
+rsa==4.9.1
 enum34==1.1.10
 google-auth==2.14.1
